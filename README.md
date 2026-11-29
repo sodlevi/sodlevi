@@ -31,52 +31,6 @@ I'm currently looking for a Junior Data Analyst or Data Analyst Intern opportuni
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>🚀 Featured Projects
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏙️ Apartment Price Analysis — Kazakhstan</h3>
-      <p>Academic team project exploring apartment asking prices in Astana, Almaty, and Shymkent.</p>
-      <ul>
-        <li>Processed <strong>79,710 raw listings</strong>; 77,049 remained after cleaning.</li>
-        <li>Studied the impact of area, rooms, floors, district, street, and building information.</li>
-        <li>District and street features reduced MAE by approximately 29% in Astana, 32% in Almaty, and 12% in Shymkent versus the apartment-only model.</li>
-      </ul>
-      <p><sub>Python · Data Cleaning · EDA · Feature Engineering · Model Evaluation</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Students' Performance Analysis</h3>
-      <p>Statistical analysis of student exam performance and group differences.</p>
-      <ul>
-        <li>Performed exploratory data analysis.</li>
-        <li>Applied Kruskal–Wallis testing and Dunn's post-hoc test.</li>
-        <li>Interpreted statistical results and compared groups.</li>
-      </ul>
-      <p><sub>Python · Pandas · Statistics · Hypothesis Testing</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💹 Financial Data Analysis</h3>
-      <p>Academic project focused on exploring financial data and testing differences between groups.</p>
-      <ul>
-        <li>Cleaned and explored a dataset using Python.</li>
-        <li>Used Welch's t-test to compare groups.</li>
-        <li>Summarized findings using statistical results and visualizations.</li>
-      </ul>
-      <p><sub>Python · Pandas · NumPy · Statistics · Data Visualization</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚌 AITU Campus Shuttle & Mobility Data</h3>
-      <p>Academic data-streaming project related to campus shuttle and mobility data.</p>
-      <ul>
-        <li>Worked with a transportation and mobility data use case.</li>
-        <li>Explored data-processing concepts in a team project.</li>
-      </ul>
-      <p><a href="https://github.com/sodlev/Data-Streaming-AITU-Campus-Shuttle-and-Mobility-Data">View repository →</a></p>
-      <p><sub>Data Streaming · Data Processing · GitHub</sub></p>
-    </td>
-  </tr>
 </table>🎓 Education
 Astana IT University
 Bachelor's studies · Big Data Analysis
