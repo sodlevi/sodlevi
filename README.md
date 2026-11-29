@@ -7,9 +7,6 @@
   <a href="https://www.linkedin.com/in/eldos-akhmetkali-ba4056330/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/sodlev">
-    <img src="https://img.shields.io/badge/GitHub-sodlev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <img src="https://img.shields.io/badge/Location-Astana%2C%20Kazakhstan-2C5364?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p><div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=2C5364&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+useful+insights;Python+%7C+Pandas+%7C+NumPy;Statistics+%7C+Data+Analysis+%7C+Visualization" alt="Typing introduction" />
@@ -92,8 +89,5 @@ Astana, Kazakhstan
 <p>
   <a href="https://www.linkedin.com/in/eldos-akhmetkali-ba4056330/">
     <img src="https://img.shields.io/badge/LinkedIn-Eldos%20Akhmetkali-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-  <a href="https://github.com/sodlev">
-    <img src="https://img.shields.io/badge/GitHub-@sodlev-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
 </p><p align="center"><sub>Open to Junior Data Analyst opportunities, internships, and collaborative projects.</sub></p>
